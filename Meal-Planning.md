@@ -1,11 +1,11 @@
-### Friday
+## Friday
 
 #### Kickoff
 - Pizza
 - Beer
 - Softdrinks
 
-### Saturday
+## Saturday
 
 #### Breakfast
 - Pastries (Costco)
@@ -21,8 +21,10 @@
 - Costco for snacks
      - Granola
      - Goldfish
+     - Chips
+     - Stringcheese
 
-### Sunday
+## Sunday
 
 #### Breakfast
 - Biscuitville
