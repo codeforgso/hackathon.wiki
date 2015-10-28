@@ -22,7 +22,7 @@
      - Granola
      - Goldfish
      - Chips
-     - Stringcheese
+     - String cheese
 
 ## Sunday
 
